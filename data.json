@@ -1,0 +1,322 @@
+[
+  {
+    "no": 1,
+    "purchaserName": "Abdi Kumera Tesso",
+    "totalAmount": 13500.00,
+    "settledAmount": 13500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 2,
+    "purchaserName": "Abdi Yaikob Mulatu",
+    "totalAmount": 174400.00,
+    "settledAmount": 174400.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 3,
+    "purchaserName": "Abeba Haile Eshetu",
+    "totalAmount": 27000.00,
+    "settledAmount": 27000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 4,
+    "purchaserName": "Abiy Abeba Tefera",
+    "totalAmount": 41000.00,
+    "settledAmount": 41000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 5,
+    "purchaserName": "Abiy Tibebu Adenew",
+    "totalAmount": 245652.17,
+    "settledAmount": 245652.17,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 6,
+    "purchaserName": "Abraham Aregawi G/Hiwot",
+    "totalAmount": 87010.00,
+    "settledAmount": 87010.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 7,
+    "purchaserName": "Adisu Gonder Berenda",
+    "totalAmount": 68000.00,
+    "settledAmount": 68000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 8,
+    "purchaserName": "Adisu Mamo Ayana",
+    "totalAmount": 15750.00,
+    "settledAmount": 15750.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 9,
+    "purchaserName": "Alemayew Yonas Hordofa",
+    "totalAmount": 1089177.08,
+    "settledAmount": 1089177.08,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 10,
+    "purchaserName": "Amdee Altaye Zike",
+    "totalAmount": 12589500.00,
+    "settledAmount": 12589500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 11,
+    "purchaserName": "Amerti Gemechu Dinagde",
+    "totalAmount": 2034534.86,
+    "settledAmount": 2034534.86,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 12,
+    "purchaserName": "Amir Sultan Bedewi",
+    "totalAmount": 27000.00,
+    "settledAmount": 27000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 13,
+    "purchaserName": "Ashebir Abera Abebe",
+    "totalAmount": 109060.01,
+    "settledAmount": 109060.01,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 14,
+    "purchaserName": "Ayana Alemu Tesema",
+    "totalAmount": 10500.00,
+    "settledAmount": 10500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 15,
+    "purchaserName": "Ayansa Kebede Kitila",
+    "totalAmount": 68800.00,
+    "settledAmount": 68800.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 16,
+    "purchaserName": "Ayantu Kefale Marine",
+    "totalAmount": 584022.04,
+    "settledAmount": 584022.04,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 17,
+    "purchaserName": "Bacha Adamu Etefa",
+    "totalAmount": 2434230.36,
+    "settledAmount": 2434230.36,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 18,
+    "purchaserName": "Bethlehem Fufa Urgessa",
+    "totalAmount": 19374836.59,
+    "settledAmount": 19374836.59,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 19,
+    "purchaserName": "Bikila Kumera Tolasa",
+    "totalAmount": 21248.44,
+    "settledAmount": 21248.44,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 20,
+    "purchaserName": "Biruk Worku Challa",
+    "totalAmount": 88053.00,
+    "settledAmount": 88053.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 21,
+    "purchaserName": "Chala Fite Bucho",
+    "totalAmount": 2918507.41,
+    "settledAmount": 2918507.41,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 22,
+    "purchaserName": "Daniel Bulti Gelan",
+    "totalAmount": 155690.98,
+    "settledAmount": 155690.98,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 23,
+    "purchaserName": "Deme Buli Feyissa",
+    "totalAmount": 124805.46,
+    "settledAmount": 124805.46,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 24,
+    "purchaserName": "Derartu Kebede Belay",
+    "totalAmount": 451129.73,
+    "settledAmount": 451129.73,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 25,
+    "purchaserName": "Dereje Degefu Ayana",
+    "totalAmount": 85757163.53,
+    "settledAmount": 85757163.53,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 26,
+    "purchaserName": "Enaniye Woretaw Tafese",
+    "totalAmount": 50907075.24,
+    "settledAmount": 50907075.24,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 27,
+    "purchaserName": "Endalew Temesgen Werknh",
+    "totalAmount": 9671.20,
+    "settledAmount": 9671.20,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 28,
+    "purchaserName": "Ephrem Nigus Bishaw",
+    "totalAmount": 4417372.23,
+    "settledAmount": 4417372.23,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 29,
+    "purchaserName": "Eyoha Gadisa Zeleke",
+    "totalAmount": 3714668.89,
+    "settledAmount": 3714668.89,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 30,
+    "purchaserName": "Fassil Bayansegn Assefa",
+    "totalAmount": 10500.00,
+    "settledAmount": 10500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 31,
+    "purchaserName": "Fetiha Seyoum Kidane",
+    "totalAmount": 10500.00,
+    "settledAmount": 10500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 32,
+    "purchaserName": "Fraol Wase Alemu",
+    "totalAmount": 30000.00,
+    "settledAmount": 30000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 33,
+    "purchaserName": "Gadisa Kalbesa Regasa",
+    "totalAmount": 40000.00,
+    "settledAmount": 40000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 34,
+    "purchaserName": "Gemechu Turi Gurara",
+    "totalAmount": 29000.00,
+    "settledAmount": 29000.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 35,
+    "purchaserName": "Getachew Shiferaw Negeri",
+    "totalAmount": 438001.40,
+    "settledAmount": 438001.40,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 36,
+    "purchaserName": "Gidyelem Shibu Kelecha",
+    "totalAmount": 51400.00,
+    "settledAmount": 51400.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 37,
+    "purchaserName": "Hiwot Ayal Abera",
+    "totalAmount": 5415248.92,
+    "settledAmount": 5415248.92,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 38,
+    "purchaserName": "Idosa Aguma Wakene",
+    "totalAmount": 4500.00,
+    "settledAmount": 4500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 39,
+    "purchaserName": "Jaleta Ayana Daka",
+    "totalAmount": 1600.00,
+    "settledAmount": 1600.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  },
+  {
+    "no": 40,
+    "purchaserName": "Jemal Tariku Tesso",
+    "totalAmount": 12500.00,
+    "settledAmount": 12500.00,
+    "unsettledAmount": 0.00,
+    "settledPercentage": 0.0
+  }
+]
