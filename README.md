@@ -1,67 +1,16 @@
-# Advance Settlement Dashboard
+# React + Vite
 
-A modern, responsive web dashboard for managing and displaying advance settlement data for Gutema Firisa Construction.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
+Currently, two official plugins are available:
 
-- Real-time data visualization
-- Search functionality
-- Responsive design that works on all devices
-- Summary cards with key metrics
-- Detailed transaction table
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Local Development
+## React Compiler
 
-### Prerequisites
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- Node.js (v14 or higher)
-- npm (comes with Node.js)
+## Expanding the ESLint configuration
 
-### Setup
-
-1. Clone the repository:
-   ```bash
-   git clone [your-repository-url]
-   cd [repository-name]
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm start
-   ```
-
-4. Open your browser and navigate to `http://localhost:3000`
-
-## Deployment
-
-This application can be easily deployed to Netlify with just a few clicks:
-
-### Deploy to Netlify
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yourusername/your-repo-name)
-
-Or manually:
-
-1. Push your code to a GitHub repository
-2. Sign in to [Netlify](https://app.netlify.com/)
-3. Click on "New site from Git"
-4. Select your repository
-5. Configure the build settings:
-   - Build command: (leave empty)
-   - Publish directory: (leave empty)
-6. Click "Deploy site"
-
-### Environment Variables
-
-No environment variables are required for basic functionality.
-
-## Technologies Used
-
-- HTML5, CSS3, JavaScript (ES6+)
-- Google Material Icons
-- Netlify for hosting
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
